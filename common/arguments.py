@@ -26,7 +26,7 @@ class opts():
         # self.parser.add_argument('--test', action='store_true')
         self.parser.add_argument('--test', type=int, default=1) # 
         self.parser.add_argument('--nepoch', type=int, default=41) # 
-        self.parser.add_argument('--batch_size', type=int, default=128, help='can be changed depending on your machine') # default 128
+        self.parser.add_argument('--batch_size', type=int, default=512, help='can be changed depending on your machine') # default 128
         self.parser.add_argument('--lr', type=float, default=1e-3)
         self.parser.add_argument('--lr_decay_large', type=float, default=0.5)
         self.parser.add_argument('--large_decay_epoch', type=int, default=5)
