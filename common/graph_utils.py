@@ -6,11 +6,11 @@ import scipy.sparse as sp
 
 def normalize(mx):
     """Row-normalize sparse matrix"""
-    rowsum = np.array(mx.sum(1)) # 1 压缩列。将每一行元素相加
+    rowsum = np.array(mx.sum(1)) 
     r_inv = np.power(rowsum, -1).flatten()
-    r_inv[np.isinf(r_inv)] = 0. # 将+/-inf 置为0 
-    r_mat_inv = sp.diags(r_inv) # 构造对角阵
-    mx = r_mat_inv.dot(mx) # 
+    r_inv[np.isinf(r_inv)] = 0. 
+    r_mat_inv = sp.diags(r_inv)
+    mx = r_mat_inv.dot(mx)
     return mx
 
 def sparse_mx_to_torch_sparse_tensor(sparse_mx):
