@@ -22,9 +22,14 @@ We set up the Human3.6M dataset in the same way as [VideoPose3D](https://github.
 We set up the MPI-INF-3DHP dataset in the same way as [P-STMO](https://github.com/paTRICK-swk/P-STMO).
 
 ## Training from scratch
-For the training stage, please run:
+For training the model on Human3.6m using 2D keypoints obtained by CPN, please run:
 ```bash
-python run.py --train --epoch 20
+python run.py -k cpn_ft_h36m_dbb --train --batch_size 512 --epoch 20
+```
+
+For training the model on Human3.6m using ground-truth 2D keypoints, please run:
+```bash
+python run.py -k gt --train --batch_size 256 --epoch 20
 ```
 
 ## Evaluating our models
