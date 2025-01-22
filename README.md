@@ -30,7 +30,7 @@ python run.py --train --model model_cfi --epoch 20
 
 ## Evaluating our models
 
-You can download our pre-trained models from [Google Drive](https://drive.google.com/drive/folders/1-nd7HRCvks8Q12UqzGBTbt9yZt7LGtMe?usp=drive_link)
+You can download our pre-trained models from [Google Drive](https://drive.google.com/drive/folders/1-nd7HRCvks8Q12UqzGBTbt9yZt7LGtMe?usp=drive_link). Put `model_cfi_gt.bin`, `model_cfi_cpn.bin` in the `./checkpoint` directory. Both of the models are trained on Human3.6M dataset.
 
 
 
