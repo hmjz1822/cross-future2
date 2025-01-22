@@ -53,7 +53,7 @@ Our code refers to the following repositories.
 * [P-STMO](https://github.com/paTRICK-swk/P-STMO/tree/main)
 * [MHFormer](https://github.com/Vegetebird/MHFormer)
 
-We thank the authors for releasing their codes. If you use our code, please consider citing their works as well.
+We thank the authors for releasing their codes. If you use our code, please consider citing our paper as well.
 
 
 
