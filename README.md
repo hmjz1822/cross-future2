@@ -28,6 +28,9 @@ For the training stage, please run:
 python run.py --train --model model_cfi --epoch 20
 ```
 
+## Evaluating our models
+
+You can download our pre-trained models from [Google Drive](https://drive.google.com/drive/folders/1-nd7HRCvks8Q12UqzGBTbt9yZt7LGtMe?usp=drive_link)
 
 
 
