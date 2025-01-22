@@ -29,21 +29,21 @@ python run.py --train --epoch 20
 
 ## Evaluating our models
 
-You can download our pre-trained models from [Google Drive](https://drive.google.com/drive/folders/1-nd7HRCvks8Q12UqzGBTbt9yZt7LGtMe?usp=drive_link). Put `model_cfi_gt.bin`, `model_cfi_cpn.bin` in the `./checkpoint` directory. Both of the models are trained on Human3.6M dataset.
+You can download our pre-trained models from [Google Drive](https://drive.google.com/drive/folders/1-nd7HRCvks8Q12UqzGBTbt9yZt7LGtMe?usp=drive_link). Put `model_cfi_gt.pth`, `model_cfi_cpn.pth` in the `./checkpoint` directory. Both of the models are trained on Human3.6M dataset.
 
 To evaluate the model trained on Human3.6m using 2D keypoints obtained by CPN, run:
 ```bash
-python run.py -k cpn_ft_h36m_dbb --evaluate "./checkpoint/model_cfi_cpn.bin"
+python run.py -k cpn_ft_h36m_dbb --evaluate --previous_dir checkpoint/model_cfi_cpn.pth
 ```
 
 To evaluate the model trained on Human3.6m using ground-truth 2D keypoints, run:
 ```bash
-python run.py -k gt --evaluate "./checkpoint/model_cfi_gt.bin"
+python run.py -k gt --evaluate --previous_dir checkpoint/model_cfi_gt.pth
 ```
 
 To evaluate the model on the test set of MPI-INF-3DHP, run:
 ```bash
-python run.py --dataset 3dhp -k cpn_ft_h36m_dbb --evaluate "./checkpoint/model_cfi_cpn.bin"
+python run.py --dataset 3dhp -k cpn_ft_h36m_dbb --evaluate --previous_dir checkpoint/model_cfi_cpn.pth
 ```
 
 
