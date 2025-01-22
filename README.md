@@ -41,7 +41,7 @@ To evaluate the model trained on Human3.6m using ground-truth 2D keypoints, run:
 python run.py -k gt --evaluate "./checkpoint/model_cfi_gt.bin"
 ```
 
-To evaluate the model trained on MPI-INF-3DHP using ground-truth 2D keypoints, run:
+To evaluate the model on the test set of MPI-INF-3DHP, run:
 ```bash
 python run.py --dataset 3dhp -k cpn_ft_h36m_dbb --evaluate "./checkpoint/model_cfi_cpn.bin"
 ```
