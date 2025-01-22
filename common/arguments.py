@@ -34,7 +34,7 @@ class opts():
         self.parser.add_argument('-lrd', '--lr_decay', default=0.95, type=float)
         self.parser.add_argument('--frames', type=int, default=1)  #
         self.parser.add_argument('--pad', type=int, default=175) # 175  pad = (self.opt.frames-1) // 2 
-        self.parser.add_argument('--reload', action='store_true')
+        self.parser.add_argument('--evaluate', action='store_true')
         self.parser.add_argument('--model_dir', type=str, default='')
 
         self.parser.add_argument('--use_adaptive_fusion', action='store_true')
