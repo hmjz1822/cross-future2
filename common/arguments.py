@@ -42,7 +42,7 @@ class opts():
 
         self.parser.add_argument('--post_refine_reload', action='store_true')
         self.parser.add_argument('--checkpoint', type=str, default='')
-        self.parser.add_argument('--previous_dir', type=str, default='./pre_trained_model/pretrained')
+        self.parser.add_argument('--previous_dir', type=str, default='./checkpoint/')
         self.parser.add_argument('--n_joints', type=int, default=17)
         self.parser.add_argument('--out_joints', type=int, default=17)
         self.parser.add_argument('--out_all', type=int, default=1)
