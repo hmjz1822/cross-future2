@@ -32,15 +32,21 @@ python run.py --train --epoch 20
 
 You can download our pre-trained models from [Google Drive](https://drive.google.com/drive/folders/1-nd7HRCvks8Q12UqzGBTbt9yZt7LGtMe?usp=drive_link). Put `model_cfi_gt.bin`, `model_cfi_cpn.bin` in the `./checkpoint` directory. Both of the models are trained on Human3.6M dataset.
 
-To evaluate the model trained on the 2D keypoints obtained by CPN, run:
+To evaluate the model trained on Human3.6m using 2D keypoints obtained by CPN, run:
 ```bash
 python run.py -k cpn_ft_h36m_dbb --evaluate "./checkpoint/model_cfi_cpn.bin"
 ```
 
-To evaluate the model trained on the ground-truth 2D keypoints, run:
+To evaluate the model trained on Human3.6m using ground-truth 2D keypoints, run:
 ```bash
 python run.py -k gt --evaluate "./checkpoint/model_cfi_gt.bin"
 ```
+
+To evaluate the model trained on MPI-INF-3DHP using ground-truth 2D keypoints, run:
+```bash
+python run.py --dataset 3dhp -k cpn_ft_h36m_dbb --evaluate "./checkpoint/model_cfi_cpn.bin"
+```
+
 
 # Acknowledgement
 Our code refers to the following repositories.
