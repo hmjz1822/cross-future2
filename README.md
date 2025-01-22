@@ -34,14 +34,21 @@ You can download our pre-trained models from [Google Drive](https://drive.google
 
 To evaluate the model trained on the 2D keypoints obtained by CPN, run:
 ```bash
-python run.py -k cpn_ft_h36m_dbb --evaluate --previous_dir "./checkpoint/model_cfi_cpn.bin"
+python run.py -k cpn_ft_h36m_dbb --evaluate "./checkpoint/model_cfi_cpn.bin"
 ```
 
 To evaluate the model trained on the ground-truth 2D keypoints, run:
 ```bash
-python run.py -k gt --evaluate --previous_dir "./checkpoint/model_cfi_gt.bin"
+python run.py -k gt --evaluate "./checkpoint/model_cfi_gt.bin"
 ```
 
+# Acknowledgement
+Our code refers to the following repositories.
+* [VideoPose3D](https://github.com/facebookresearch/VideoPose3D)
+* [P-STMO](https://github.com/paTRICK-swk/P-STMO/tree/main)
+* [MHFormer](https://github.com/Vegetebird/MHFormer)
+
+We thank the authors for releasing their codes. If you use our code, please consider citing their works as well.
 
 
 
