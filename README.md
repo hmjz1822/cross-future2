@@ -9,3 +9,10 @@ Make sure you have the following dependencies installed:
 * Python 3.7.13
 * PyTorch 1.8.1
 * Matplotlib=3.1.0
+
+## Dataset
+
+Our model is evaluated on [Human3.6M](http://vision.imar.ro/human3.6m) and [HumanEva-I](http://humaneva.is.tue.mpg.de/datasets_human_1) datasets.
+
+
+
