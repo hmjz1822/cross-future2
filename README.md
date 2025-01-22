@@ -22,7 +22,6 @@ We set up the Human3.6M dataset in the same way as [VideoPose3D](https://github.
 We set up the MPI-INF-3DHP dataset in the same way as [P-STMO](https://github.com/paTRICK-swk/P-STMO).
 
 ## Training from scratch
-### Human 3.6M
 For the training stage, please run:
 ```bash
 python run.py --train --epoch 20
