@@ -25,7 +25,7 @@ We set up the MPI-INF-3DHP dataset in the same way as [P-STMO](https://github.co
 ### Human 3.6M
 For the training stage, please run:
 ```bash
-python run.py --train --model model_cfi --epoch 20
+python run.py --train --epoch 20
 ```
 
 ## Evaluating our models
