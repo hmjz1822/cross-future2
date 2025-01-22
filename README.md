@@ -34,12 +34,12 @@ You can download our pre-trained models from [Google Drive](https://drive.google
 
 To evaluate the model trained on the 2D keypoints obtained by CPN, run:
 ```bash
-python run.py -k cpn_ft_h36m_dbb --reload --previous_dir "./checkpoint/model_cfi_cpn.bin"
+python run.py -k cpn_ft_h36m_dbb --evaluate --previous_dir "./checkpoint/model_cfi_cpn.bin"
 ```
 
 To evaluate the model trained on the ground-truth 2D keypoints, run:
 ```bash
-python run.py -k gt --reload --previous_dir "./checkpoint/model_cfi_gt.bin"
+python run.py -k gt --evaluate --previous_dir "./checkpoint/model_cfi_gt.bin"
 ```
 
 
